@@ -18,7 +18,3 @@ else:
 st.title(f"{greeting}")
 st.subheader(f"its {day}")
 
-print(greeting)
-print(now)
-print(hour)
-print(day)
